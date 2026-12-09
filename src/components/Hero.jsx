@@ -19,7 +19,6 @@ export default function Hero({ onScrollTo }) {
             <span className="text-[var(--accent)]">purr-fect</span>
           </h1>
           
-          {/* 👇 这里更新了文案 */}
           <p className="text-[var(--ink-muted)] text-[19px] max-w-[52ch] mt-[20px]">
             Meow Creative App Studio crafts cute, thoughtful iPhone apps for learning,
             remembering and creating. Explore our latest releases, with more on the way.
@@ -60,11 +59,11 @@ export default function Hero({ onScrollTo }) {
             />
           </div>
 
-          {/* 右下角黄色框：kawaii_photo_frame_app_icon */}
+          {/* 右下角黄色框：更新 alt 文本为 Mochi Frame */}
           <div className="absolute w-[170px] h-[170px] rounded-[44px] bg-[linear-gradient(135deg,#ffe9a8,#ffb86b)] -rotate-[4deg] right-[18%] bottom-[0%] shadow-[0_20px_40px_rgba(255,184,107,0.35)] flex items-center justify-center animate-[floaty_7s_ease-in-out_infinite] overflow-hidden">
             <img 
               src={kawaiiPhotoFrameIcon} 
-              alt="Kawaii Photo Frame App Icon" 
+              alt="Mochi Frame App Icon" 
               className="w-full h-full object-cover rounded-[44px]" 
             />
           </div>
